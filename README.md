@@ -26,7 +26,7 @@
 
 **SquareHub x RUSL Incubation 2.0 | Challenge 2: KYC Database with Facial Recognition**  
 **Applicant Track:** Software Developer (2nd Year Undergraduate)  
-**Submission Archive:** `INCUB2_[StudentID]_[FirstName].zip`
+
 
 ---
 
@@ -181,7 +181,7 @@ To focus engineering effort on biometric pipeline transparency, threshold calibr
 - **Network:** **None required** (verified with Wi-Fi disabled)
 
 ### Step-by-Step Launch Instructions
-1. Extract `INCUB2_[StudentID]_[FirstName].zip` to a local folder (e.g., `D:\KYC_Face_Project`).
+1. Extract `VeriKYC.zip` to a local folder (e.g., `D:\KYC_Face_Project`).
 2. **Windows One-Click Launch:** Double-click **`start_app.bat`**, or open PowerShell in the project root and run:
    ```powershell
    .\venv\Scripts\Activate.ps1

@@ -1,4 +1,28 @@
-# VeriKYC Studio — Remote Biometric Onboarding Prototype
+<div align="center">
+  <img src="docs/assets/logo.png" alt="VeriKYC Studio Logo" width="200">
+  <h1>VeriKYC Studio</h1>
+  <p>Offline Remote KYC Facial Verification & Human-in-the-Loop Compliance Workbench</p>
+</div>
+
+---
+
+
+<div align="center">
+
+
+![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Starlette](https://img.shields.io/badge/Starlette-ASGI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-YuNet%20%2B%20SFace-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-Local%20Audit-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![Privacy](https://img.shields.io/badge/Privacy-100%25%20Offline-2EA043?style=for-the-badge)
+
+*Incubator 2.0 — Challenge 2 Submission · Calibrated 3-Band Advisory Decision Engine*
+
+</div>
+
+---
+
+
 
 **SquareHub x RUSL Incubation 2.0 | Challenge 2: KYC Database with Facial Recognition**  
 **Applicant Track:** Software Developer (2nd Year Undergraduate)  
@@ -175,3 +199,17 @@ To focus engineering effort on biometric pipeline transparency, threshold calibr
 - [`docs/timeline.md`](docs/timeline.md) — Project milestones, architectural decisions, and iteration log.
 - [`docs/left_out.md`](docs/left_out.md) — Comprehensive list of omitted features, security trade-offs, and production roadmap.
 - [`docs/research.md`](docs/research.md) — Research notes on YuNet/SFace embeddings, cosine similarity distributions, fairness across lighting/demographics, and presentation attack risks.
+
+---
+
+<div align="center">
+
+### VeriKYC Studio
+*Built for transparent, human-supervised remote identity verification.*
+
+**Designed & Developed with ❤️ by Pabasara Lakmal**
+
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=flat-square&logo=github)](https://github.com/Pabasaralakmal2)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://linkedin.com/in/pabasara-lakmal-5719a8213)
+
+</div>
